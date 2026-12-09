@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T08:43:00.746434+00:00",
+  "scraped_at": "2026-12-09T08:03:39.363168+00:00",
   "models": [
     {
       "slug": "qwen3.8",
@@ -9,9 +9,9 @@
         "tools",
         "vision"
       ],
-      "pulls": 8600000,
-      "pulls_text": "8.6M \n  Downloads",
-      "blurb": "qwen3.8 5d Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks. 8.6M 13 tags 27b",
+      "pulls": 8700000,
+      "pulls_text": "8.7M \n  Downloads",
+      "blurb": "qwen3.8 6d Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks. 8.7M 13 tags 27b",
       "name": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
       "description": "Readme Highlights Qwen3.8-27B features the following enhancements: Core Capabilities : Comprehensive improvements across coding, professional work, research, and long-horizon agentic tasks. Agent Execution : Stronger autonomous planning and better handling of environment feedback, leading to more reliable end-to-end task completion. Downstream Compatibility : Broader support for popular harnesses and development tools, making it easier to integrate into your existing stack. Flexible Thinking Control : Thinking mode is on by default and can be disabled per request; reasoning depth can be tuned with reasoning_effort , and reasoning context from historical messages is retained via preserve_thinking . Vision-Language Understanding : Native support for image and video understanding, from STEM diagrams and documents to hour-scale videos. Benchmark Write Preview ### Highlights Qwen3.8-27B features the following enhancements: - **Core Capabilities**: Comprehensive improvements across coding, professional work, research, and long-horizon agentic tasks. - **Agent Execution**: Stronger autonomous planning and better handling of environment feedback, leading to more reliable end-to-end task completion. - **Downstream Compatibility**: Broader support for popular harnesses and development tools, making it easier to integrate into your existing stack. - **Flexible Thinking Control**: Thinking mode is on by default and can be disabled per request; reasoning depth can be tuned with `reasoning_effort`, and reasoning context from historical messages is retained via `preserve_thinking`. - **Vision-Language Understanding**: Native support for image and video understanding, from STEM diagrams and documents to hour-scale videos. ### Benchmark ![text performance](/assets/library/qwen3.8/2a76d126-0f06-40a0-b1b4-5884fd2dc3c7) ![VL performance](/assets/library/qwen3.8/354ae68e-231d-46fb-adf3-6190665b96e0) Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)",
       "variants": [
@@ -115,9 +115,9 @@
         "thinking",
         "tools"
       ],
-      "pulls": 977000,
-      "pulls_text": "977K \n  Downloads",
-      "blurb": "nemotron-3.5-lightning 1mo NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents. 977K 11 tags 30b",
+      "pulls": 980500,
+      "pulls_text": "980.5K \n  Downloads",
+      "blurb": "nemotron-3.5-lightning 1mo NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents. 980.5K 11 tags 30b",
       "name": "NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.",
       "description": "Readme NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for the execution layer of always-on agents. It is designed for harnesses like OpenClaw and Hermes Agent—all supported by the NVIDIA NemoClaw open source security and management stack for running always-on AI agents. Nemotron 3.5 Lightning offers 4x higher throughput and 30% lower task completion time compared to other leading open models of similar size Use cases Personal agents : Power long-running personal assistants for everyday tasks, like managing your email, calendar, projects and bookings. Run these agents locally on your PC to leverage contextualized intel. Financial services workflows : Power special agents for specialized financial services tasks, such as extracting data from documents, checking policy rules, monitoring risk signals, and preparing structured summaries. Cybersecurity operations : Power special agents for specialized security tasks, such as enriching alerts, classifying incidents, querying logs, validating controls, correlating indicators, and preparing structured findings for analysts. Telecom : Power special agents for autonomous networks and proactive customer care, such as triaging network alarms, optimizing network configurations, and answering billing questions. Retail : Power special agents for enriching product catalogs, resolving inventory and fulfillment exceptions, assisting product discovery, and answering order, return, or loyalty questions Benchmarks Write Preview NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for the execution layer of always-on agents. It is designed for harnesses like OpenClaw and Hermes Agent—all supported by the NVIDIA NemoClaw open source security and management stack for running always-on AI agents. Nemotron 3.5 Lightning offers 4x higher throughput and 30% lower task completion time compared to other leading open models of simila",
       "variants": [
@@ -209,9 +209,9 @@
         "tools",
         "vision"
       ],
-      "pulls": 650400,
-      "pulls_text": "650.4K \n  Downloads",
-      "blurb": "qwen4 4d Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks. 650.1K 7 tags",
+      "pulls": 767500,
+      "pulls_text": "767.5K \n  Downloads",
+      "blurb": "qwen4 5d Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks. 767.4K 7 tags",
       "name": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
       "description": "Readme Qwen4-35B-A3B is a fast, efficient open model from Alibaba, built for long, multi-step work like coding, agents and everyday knowledge tasks. Highlights Efficient architecture: a hybrid of linear and sparse attention gives faster inference and a much smaller cache on long inputs, with a native 1M-token context window. Long, multi-step work: stronger at sustained tasks across knowledge work, and at coding visual and creative work such as frontend development, 3D modeling and games. Token efficiency: fewer rounds per task and more concise thinking at every effort level. Adjustable thinking: four reasoning effort levels: xhigh, high (default), low and off. Benchmarks Qwen compares Qwen4-35B-A3B with its Qwen 3.8 models and Inkling2 Mini on coding, agent, professional-work and reasoning benchmarks. Reference Hugging Face: Qwen4-35B-A3B · Qwen4-35B-A3B-FP8 License: Apache 2.0 Write Preview Qwen4-35B-A3B is a fast, efficient open model from Alibaba, built for long, multi-step work like coding, agents and everyday knowledge tasks. ### Highlights - **Efficient architecture:** a hybrid of linear and sparse attention gives faster inference and a much smaller cache on long inputs, with a native 1M-token context window. - **Long, multi-step work:** stronger at sustained tasks across knowledge work, and at coding visual and creative work such as frontend development, 3D modeling and games. - **Token efficiency:** fewer rounds per task and more concise thinking at every effort level. - **Adjustable thinking:** four reasoning effort levels: xhigh, high (default), low and off. ### Benchmarks Qwen compares Qwen4-35B-A3B with its Qwen 3.8 models and Inkling2 Mini on coding, agent, professional-work and reasoning benchmarks. ![Qwen4-35B-A3B benchmarks](/assets/library/qwen4/6dba0007-231e-4166-94e0-95f544b36f79) ### Reference - **Hugging Face:** [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) - **Lic",
       "variants": [
@@ -274,9 +274,9 @@
         "tools",
         "vision"
       ],
-      "pulls": 573300,
-      "pulls_text": "573.3K \n  Downloads",
-      "blurb": "ornith-1.5 1mo Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement. 573.3K 6 tags 9b 35b 122b 397b",
+      "pulls": 576100,
+      "pulls_text": "576.1K \n  Downloads",
+      "blurb": "ornith-1.5 1mo Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement. 576.1K 6 tags 9b 35b 122b 397b",
       "name": "Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.",
       "description": "Readme Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement. Ornith-1.5 extends Ornith-1.0 by expanding the self-improvement loop from scaffold and rollout optimization to jointly optimizing task generation, scaffold construction, and solution rollouts. Rather than relying on a fixed set of human-curated tasks and manually designed harnesses, Ornith-1.5 continuously generates new training tasks, discovers effective strategies for solving them, and improves the policy through reinforcement learning. For more details on the task, harness, and rollout reward design, please refer to our blog . Model Changelog Release Ornith-1.5-122B (Oct 20, 2026). Release Ornith-1.5-397B, Ornith-1.5-35B-A3B, Ornith-1.5-9B (Aug 19, 2026). Ornith-1.5-122B Ornith-1.5-122B delivers frontier-level capabilities with exceptional inference efficiency. With superior instruction following, stronger task decomposition, and deeper understanding of real-world workflows, it achieves state-of-the-art performance among open-source models of comparable size, while running on a single NVIDIA DGX card! Ornith-1.5-397B Ornith-1.5-35B-A3B Ornith-1.5-9B Write Preview ![ornith_logo.png](/assets/chirpchirp/ornith-1.5/0be8f84b-8da2-47f6-8f48-3699a678dca8) Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement. Ornith-1.5 extends Ornith-1.0 by expanding the self-improvement loop from scaffold and rollout optimization to jointly optimizing task generation, scaffold construction, and solution rollouts. Rather than relying on a fixed set of human-curated tasks and manually designed harnesses, Ornith-1.5 continuously generates new training tasks, discovers effective strategies for solving them, and improves the policy through reinforcement learning. For more details on the task, harness, and rollout reward design, please refer to our [blog](https://ornith.ai/ornith_1_",
       "variants": [
@@ -332,8 +332,8 @@
         "thinking",
         "tools"
       ],
-      "pulls": 458800,
-      "pulls_text": "458.8K \n  Downloads",
+      "pulls": 466200,
+      "pulls_text": "466.2K \n  Downloads",
       "blurb": "glm-5.3 3mo cloud Z.ai's flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks. 1M $ $ $ $",
       "name": "Z.ai's flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks.",
       "description": "Readme This model is hosted in the United States and Europe. Like all other models on Ollama’s cloud, this model follows Ollama’s privacy policy with zero data retention. GLM-5.3 is Z.ai’s flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks. GLM-5.3 uses the same base model as GLM-5.2 — every gain comes from post-training. Compared with GLM-5.2, it is much better at complex coding and long-horizon tasks, including a 50% improvement on Z.ai’s in-house Code Bench. What’s new Stronger coding: Terminal-Bench 3.0 improves from 4.6 to 28.3, DeepSWE v1.1 from 46.2 to 66.9, and Terminal-Bench 2.1 from 81.0 to 88.2 over GLM-5.2. Long-horizon agentic tasks: SWE-Marathon more than doubles (19.4 → 42.5), with the top scores in Z.ai’s evaluations on AutomationBench (48.2) and GDPval-AA v2 (1769). Security research: state of the art on CyberGym (84.5) for vulnerability discovery. Adjustable reasoning effort: reasoning_effort accepts low , high , and max , and defaults to max . For chat, set clear_thinking to true . 1M token context window: the same long context as GLM-5.2, for project-level engineering work and long-running sessions. Agentic coding GLM-5.3 is built for coding agents, including Claude Code, OpenCode, Hermes Agent, and OpenClaw. Z.ai’s results below were measured in the Claude Code harness with maximum reasoning effort. Benchmarks Benchmark GLM-5.3 GLM-5.2 Kimi K3 DeepSeek-V4 Pro-0813 Qwen3.8-Max Opus 4.8 Fable 5 GPT-5.6 Sol Terminal Bench 2.1 88.2 81.0 88.3 87.9 86.6 85.0 88.0 88.8 Terminal Bench 3.0 28.3 4.6 17.4 – – 21.1 33.7 34.6 DeepSWE (v1.1) 66.9 46.2 67.5 62.7 56.6 58.0 69.7 72.7 NL2Repo 58.0 48.9 58.0 61.1 55.9 69.7 – – ProgramBench (Almost Solved) 19.0 9.5 17.5 – 10.5 15.5 33.0 23.0 FrontierSWE 78.1 67.5 – – – 66.5 88.2 – SWE-Marathon (v1.1) 42.5 19.4 48.1 – – 48.8 33.1 42.5 PostTrainBench 39.8 31.7 32.0 – – 32.9 41.8 36.2 CyberGym 84.5 77.2 80.0 83.3 78.5 78.1 83.8 83.6 ExploitGym (2h / 6h) 10",
@@ -356,9 +356,9 @@
         "tools",
         "vision"
       ],
-      "pulls": 366700,
-      "pulls_text": "366.7K \n  Downloads",
-      "blurb": "inkling-2-mini 3d Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token. 366.7K 5 tags",
+      "pulls": 385100,
+      "pulls_text": "385.1K \n  Downloads",
+      "blurb": "inkling-2-mini 4d Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token. 385.1K 5 tags",
       "name": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
       "description": "Readme Inkling 2 Mini is a small open-weights model from Thinking Machines, small enough to run on a Mac with 32GB+ memory. It has 26B parameters with 5.4B active per token, and loops its middle layers so it does more computation on each token instead of writing more tokens. It’s built for coding, agentic workflows such as computer use, design work that relies on strong visual reasoning, and finance tasks. Get started ollama run inkling-2-mini Key features Runs locally: 26B parameters with 5.4B active per token; runs on a Mac with 32GB+ memory or a DGX Spark. Looping: 12 of its 24 layers run three times per token, so it does more computation on each token instead of writing more tokens. Built for real work: coding, agentic workflows such as finance, computer use, and design with strong visual reasoning. Native 4-bit: trained in NVFP4 and shipped in the same precision, so there’s no quantization loss. Open weights: Apache 2.0. Benchmarks Inkling 2 Mini scores high on coding (79.2% on SWE-Bench Verified, 48.2% on DeepSWE), tool use for agents (82.7% on MCP Atlas) and deep research (85.3% on DeepSearchQA). Inkling 2 Mini also has strong visual reasoning for computer use and design : 76.5% on ScreenSpot Pro (finding things on a screen) and 92.8% on OmniDocBench (reading documents). Reference Thinking Machines Blog Thinking Machines Model Card Write Preview <img src=\"/assets/library/inkling-2-small/20b1694c-999c-4a4d-9959-7e31a2768cb8\" width=\"260\" /> Inkling 2 Mini is a small open-weights model from Thinking Machines, small enough to run on a Mac with 32GB+ memory. It has 26B parameters with 5.4B active per token, and loops its middle layers so it does more computation on each token instead of writing more tokens. It's built for coding, agentic workflows such as computer use, design work that relies on strong visual reasoning, and finance tasks. ## Get started ``` ollama run inkling-2-mini ``` ## Key features - **Runs locally:** 26B parameters with 5.4B active per token;",
       "variants": [
@@ -409,8 +409,8 @@
         "tools",
         "vision"
       ],
-      "pulls": 332200,
-      "pulls_text": "332.2K \n  Downloads",
+      "pulls": 334600,
+      "pulls_text": "334.6K \n  Downloads",
       "blurb": "deepseek-v4.1-flash 1mo cloud Designed for greater capability, faster inference, higher throughput, and scaling to larger models. 1M $ $ $ $",
       "name": "Designed for greater capability, faster inference, higher throughput, and scaling to larger models.",
       "description": "Readme DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression DeepSeek-V4.1-Flash is an advanced tool designed to enhance search capabilities, providing users with faster and more accurate results. It’s a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. DeepSeek-V4.1-Flash uses a Causal Encoder-Decoder (CED) design, stacking a 20-layer causal encoder on top of a 20-layer decoder for 40 Transformer layers total. Under CED, the decoder’s global KV cache is built by projecting the encoder’s final hidden states, instead of being computed from each decoder layer’s hidden states as it normally would be. As a result, only 8B parameters are active per token during prefill and 16B during decode , which cuts costs significantly for agentic workloads that process a lot of input. ￼ DeepSeek-V4.1-Flash builds on Compressed Sparse Attention 2 (CSA2) , where every attention layer runs in one of three fixed modes - Full , Reindex , or Reuse - letting layers share main KV, share indexer K, and recycle Top-K sparse-attention indices. In the decoder, a Hierarchical Sparse Indexer caps later indexing layers to a candidate pool built by the first Full Mode layer, so indexer cost at deeper layers stays bounded no matter how long the context gets. Together with FP4 main KV caching (E2M1 values, one E4M3 scale per 16 channels), this brings the global KV cache down to 890 bytes per token - about a quarter of DeepSeek-V4-Flash. Benchmark (Metric) Opus-5.0 GPT-5.6 Sol K3 GLM-5.3 DS-V4-Pro DS-V4-Flash DS-V4.1-Flash Reasoning GPQA Diamond (Pass@1) 93.4 94.1 92.9 88.1 92.4 89.9 90.9 HLE (Pass@1) 56.3 44.5 43.5 42.0† 42.7† 37.8† 36.8 (39.1†) Codeforces (Rating) — — — — 3348 3289 3471 MathArena Apex (Pass@1) — — 65.6 — 65.3 58.6 65.6 Agentic Terminal-Bench 2.1 (Pass@1) 89.1 88.8 88.3 88.2 87.9 82.7 90.6 Terminal-Bench 3.0 (Pass@1) 43.3 34.4 17.7 28.3 11.8 7.6 30.0 Terminal-Bench 4.0 (Pass@1) 51.8 39.9 12.6 37.9 1",
@@ -439,9 +439,9 @@
         "multimodal",
         "vision"
       ],
-      "pulls": 273600,
-      "pulls_text": "273.6K \n  Downloads",
-      "blurb": "embeddinggemma-2 1mo audio EmbeddingGemma 2 is a model from Google built on the Gemma 4 architecture. 273.6K 21 tags 270m 440m 570m 740m",
+      "pulls": 282100,
+      "pulls_text": "282.1K \n  Downloads",
+      "blurb": "embeddinggemma-2 1mo audio EmbeddingGemma 2 is a model from Google built on the Gemma 4 architecture. 282.1K 21 tags 270m 440m 570m 740m",
       "name": "EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture.",
       "description": "Readme EmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs—and combinations thereof—into a single, unified 768-dimensional vector space. The model has 740M total parameters, combining a 270M parameter text model with modular vision (170M) and audio (300M) encoders. Designed to run on consumer hardware such as mobile devices and laptops, EmbeddingGemma 2 delivers low-latency semantic representations for on-device applications, like search, retrieval-augmented generation (RAG), classification, and clustering. EmbeddingGemma 2 builds upon the architectural and capability advancements of Gemma 4, offering several core features: Native multimodality: Native multimodality: Unifies 4 modalities (text, images, video, and audio) in a single shared 768-dimensional embedding space. Multilinguality and code: EmbeddingGemma 2 understands 100+ languages, and achieves a ~14% improvement on code tasks relative to its predecessor. Flexible footprint: Combines a 270M parameter text backbone (130M transformer + 140M embedder) with selectively loadable vision (170M) and audio (300M) encoders, allowing developers to load only the modalities required for their use case. Matryoshka Representation Learning (MRL): Native support for truncated embeddings across 128d, 256d, 512d, and 768d, enabling up to a 6x reduction in vector storage costs with minimal impact on quality. Context length: 8K token context window, capable of processing minutes of audio or video. Task-steered representations: Uses lightweight text instruction prefixes to optimize embeddings for different tasks (search, classification, clustering, semantic similarity, etc.). Model Overview Parameters Total 740M Backbone 130M Embedder 140M Modality Encoders Vision: 170M Audio: 300M Architecture Layers 24 Model Dimension 512 Hidden Dimension 2048 Sliding Window 1024 tokens Vocabulary Size 262,144 # Heads 4 # KV-Heads (Local/Global) 2 ⁄ 1 Loc",
       "variants": [
@@ -602,9 +602,9 @@
         "tools",
         "vision"
       ],
-      "pulls": 269300,
-      "pulls_text": "269.3K \n  Downloads",
-      "blurb": "bonsai-2 1mo Bonsai 2 from Prism ML is a family of models built for ternary weights – smaller models with close to full-precision quality. 269.3K 9 tags 2b 4b 9b 27b",
+      "pulls": 272900,
+      "pulls_text": "272.9K \n  Downloads",
+      "blurb": "bonsai-2 1mo Bonsai 2 from Prism ML is a family of models built for ternary weights – smaller models with close to full-precision quality. 272.9K 9 tags 2b 4b 9b 27b",
       "name": "Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.",
       "description": "Readme Bonsai 2 from Prism ML is a family of vision models built for ternary weights (−1, 0 or +1): about half the size of standard 4-bit models, at close to full-precision quality. All sizes support thinking, tool calling, image input and a 262K-token context window. References Prism ML on Hugging Face Bonsai 2 27B whitepaper License: Apache 2.0 Write Preview Bonsai 2 from [Prism ML](https://prismml.com) is a family of vision models built for ternary weights (−1, 0 or +1): about half the size of standard 4-bit models, at close to full-precision quality. All sizes support thinking, tool calling, image input and a 262K-token context window. ## References - [Prism ML on Hugging Face](https://huggingface.co/prism-ml) - [Bonsai 2 27B whitepaper](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/bonsai-2-27b-whitepaper.pdf) - License: Apache 2.0 Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)",
       "variants": [
@@ -683,8 +683,8 @@
         "tools",
         "vision"
       ],
-      "pulls": 262900,
-      "pulls_text": "262.9K \n  Downloads",
+      "pulls": 264500,
+      "pulls_text": "264.5K \n  Downloads",
       "blurb": "glm-5.3-flash 3mo cloud Z.ai's first natively model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters. 1M $ $ $ $",
       "name": "Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
       "description": "Readme This model is hosted in the United States and Europe. Like all other models on Ollama’s cloud, this model follows Ollama’s privacy policy with zero data retention. GLM-5.3-Flash is the first natively multimodal model in Z.ai’s GLM-5 series. With 320B total parameters and just 18B active, it outperforms GLM-5.2 across benchmarks and real-world workloads at one-tenth the cost, while approaching Claude Opus 4.8 on coding and agentic benchmarks. Before release, Z.ai tested GLM-5.3-Flash anonymously as ox-alpha where it became the most popular model of the week. Key Features Agentic Coding : Built for sustained, multi-step coding in agent harnesses. Long Context : A 1M context window holds project-scale codebases and long-running sessions. Flexible Thinking : Reasoning is always on, with effort tunable per request across low, high, and max levels. Multimodal Input : Accepts image and video alongside text, for workflows that mix code with visual context. MIT Licensed Competitive performance at Flash cost Across six coding and agentic benchmarks, GLM-5.3-Flash consistently outperforms GLM-5.2, often by a wide margin: 63.4 vs. 46.2 on DeepSWE v1.1 and 48.8 vs. 26.2 on AutomationBench, while approaching Claude Opus 4.8 overall. On the Artificial Analysis Intelligence Index v4.1.1, it pushes the Pareto frontier at 57 points, a level of intelligence previously only available at roughly 10× the cost per task. The same holds on Z.ai Code Bench v1.0 (run in Claude Code 2.1.207), where GLM-5.3-Flash beats GLM-5.2 at every effort level and, at Max effort, nearly matches Claude Opus 4.8 (29.0 vs. 29.5). Built for efficient inference GLM-5.3-Flash starts from a newly trained base model, with its architecture and training recipe redesigned around capability and efficiency. Compared with GLM-4.5, it has a similar total parameter count (320B vs. 355B) but nearly halves both the active parameters (18B vs. 32B) and the number of layers (45 vs. 92). To keep attention cheap at long c",
@@ -705,9 +705,9 @@
         "thinking",
         "tools"
       ],
-      "pulls": 217900,
-      "pulls_text": "217.9K \n  Downloads",
-      "blurb": "ripple-preview 4w 65B dense model built for agentic coding, with up to 1M tokens of context. 217.9K 7 tags 65b",
+      "pulls": 219100,
+      "pulls_text": "219.1K \n  Downloads",
+      "blurb": "ripple-preview 4w 65B dense model built for agentic coding, with up to 1M tokens of context. 219.1K 7 tags 65b",
       "name": "65B dense model built for agentic coding, with up to 1M tokens of context.",
       "description": "Readme Ripple-65B Preview is a 65B dense model from Ricursive Intelligence, built for agentic coding. It is a general-purpose version of the model behind Ricursive’s AI chip-design platform. Get started ollama run ripple-preview Key Features Agentic coding : trained with large-scale reinforcement learning to work like a coding agent, carrying out multi-step tasks in a terminal. Dense, trained from scratch : 65B parameters, all active on every token, pretrained by Ricursive on 12 trillion tokens. Long context : up to 1M tokens, enough for large codebases and long agent sessions. Faster generation : on Ollama’s MLX engine, Ripple uses DFlash 2 speculative decoding to generate faster.. Open license : Apache 2.0, commercial use allowed. Benchmarks Ricursive reports a score of 80.5 on Terminal-Bench 2.1. See the launch post for details. Reference Ricursive launch post · Hugging Face card Write Preview ![images.png](/assets/library/ripple-preview/c905c99a-002b-40e7-bb5e-2d8666a77011) Ripple-65B Preview is a 65B dense model from Ricursive Intelligence, built for agentic coding. It is a general-purpose version of the model behind Ricursive's AI chip-design platform. ### Get started ``` ollama run ripple-preview ``` ### Key Features - **Agentic coding**: trained with large-scale reinforcement learning to work like a coding agent, carrying out multi-step tasks in a terminal. - **Dense, trained from scratch**: 65B parameters, all active on every token, pretrained by Ricursive on 12 trillion tokens. - **Long context**: up to 1M tokens, enough for large codebases and long agent sessions. - **Faster generation**: on Ollama’s MLX engine, Ripple uses DFlash 2 speculative decoding to generate faster.. - **Open license**: Apache 2.0, commercial use allowed. ### Benchmarks Ricursive reports a score of 80.5 on Terminal-Bench 2.1. See the [launch post](https://www.ricursive.com/ripple) for details. ### Reference [Ricursive launch post](https://www.ricursive.com/ripple) · [Hugging Face c",
       "variants": [
@@ -770,9 +770,9 @@
         "tools",
         "vision"
       ],
-      "pulls": 216100,
-      "pulls_text": "216.1K \n  Downloads",
-      "blurb": "mimo-v2.6 1mo MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows 216.1K 8 tags 9b",
+      "pulls": 218800,
+      "pulls_text": "218.8K \n  Downloads",
+      "blurb": "mimo-v2.6 1mo MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows 218.8K 8 tags 9b",
       "name": "MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows",
       "description": "Readme MiMo-V2.6-Distill-Qwen-9B MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows. Fine-tuned from Qwen3.5-9B on MiMo-generated data, it works with text and images and supports thinking and tool use. What you can use it for Software development: understand unfamiliar code, investigate failures, and draft fixes. Agent workflows: work through multi-step tasks when connected to tools. Visual coding: use screenshots or interface references to guide an implementation. Security analysis: examine code and explain potential vulnerabilities. With support for up to 256K tokens of context, the model can work across long files, documentation, and extended task histories. Get started ollama run mimo-v2.6 Evaluation Xiaomi reports these results for MiMo-V2.6-Distill-Qwen-9B: Benchmark Metric Qwen3.5-9B MiMo-V2.6-Distill-Qwen-9B SWE Verified avg@3 60.0 61.1 SWE Pro avg@3 32.0 44.6 AutomationBench v1.0.6 avg@1 5.0 30.3 Terminal Bench 2.1 avg@1 27.0 37.1 Toolathlon-Verified avg@1 25.9 35.2 See Xiaomi’s model card and the MiMo-V2.6 technical report for the evaluation setup and more results. The model is released under the MIT license. Write Preview # MiMo-V2.6-Distill-Qwen-9B MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo's 9B model for code and agent workflows. Fine-tuned from Qwen3.5-9B on MiMo-generated data, it works with text and images and supports thinking and tool use. ## What you can use it for - **Software development:** understand unfamiliar code, investigate failures, and draft fixes. - **Agent workflows:** work through multi-step tasks when connected to tools. - **Visual coding:** use screenshots or interface references to guide an implementation. - **Security analysis:** examine code and explain potential vulnerabilities. With support for up to 256K tokens of context, the model can work across long files, documentation, and extended task histories. ## Get started ```sh ollama run mimo-v2.6 ``` ## Evaluation Xiaomi reports these results for MiMo",
       "variants": [
@@ -838,9 +838,9 @@
     {
       "slug": "phonon",
       "capabilities": [],
-      "pulls": 194800,
-      "pulls_text": "194.8K \n  Downloads",
-      "blurb": "phonon 1mo Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps. 194.8K 14 tags",
+      "pulls": 196800,
+      "pulls_text": "196.8K \n  Downloads",
+      "blurb": "phonon 1mo Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps. 196.8K 14 tags",
       "name": "Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
       "description": "Readme Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps. ollama run phonon \"Good morning. Here is a short update before your first meeting.\" The default model is Phonon 31M English . It includes one voice, named default . Choose a 40M model for another language or for the multilingual checkpoint: Ollama tag Language Loaded memory on Apple M5 Max phonon ( phonon:31m-en , phonon:en ) English, 31M 121 MB phonon:40m-en English, 40M 141 MB phonon:40m-fr ( phonon:fr ) French, 40M 141 MB phonon:40m-de ( phonon:de ) German, 40M 141 MB phonon:40m-es ( phonon:es ) Spanish, 40M 141 MB phonon:40m-pt ( phonon:pt ) Portuguese, 40M 141 MB phonon:40m-multilingual ( phonon:multilingual ) All five languages, 40M 141 MB The 31M English checkpoint is released under Apache 2.0 . The 40M English , French , German , Spanish , Portuguese , and multilingual checkpoints are released under CC BY-NC 4.0 , which limits use to noncommercial purposes. Phonon produces 24 kHz mono audio. These Ollama packages require Apple Silicon and Ollama 0.40.9 or later. Give the model text intended to be spoken; formatting marks such as Markdown headings may be read aloud. For saving audio or using the speech API, see the Ollama speech guide . Write Preview Phonon is [Gradium's](https://huggingface.co/gradium) text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps. ```shell ollama run phonon \"Good morning. Here is a short update before your first meeting.\" ``` The default model is [Phonon 31M English](https://huggingface.co/gradium/phonon-31m-en). It includes one voice, named `default`. Choose a 40M model for another language or for the multilingual checkpoint: | Ollama tag | Language | Loaded memory on Apple M5 Max | |---|---|---:| | `p",
       "variants": [
@@ -953,9 +953,9 @@
         "tools",
         "vision"
       ],
-      "pulls": 25800,
-      "pulls_text": "25.8K \n  Downloads",
-      "blurb": "medgemma2 5d audio Google's most advanced open model for health AI, built for real-world clinical workflows. 25.8K 18 tags e4b 26b",
+      "pulls": 29800,
+      "pulls_text": "29.8K \n  Downloads",
+      "blurb": "medgemma2 6d audio Google's most advanced open model for health AI, built for real-world clinical workflows. 29.8K 18 tags e4b 26b",
       "name": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
       "description": "Readme MedGemma 2 is the next generation of Google’s open models for health AI, built on Gemma 4. It moves beyond answering questions about medical images to reasoning and tool use for real clinical workflows. MedGemma 2 4B (E4B): a compact model for local, edge and mobile use. Text and image input, plus audio input (E4B only). MedGemma 2 26B MoE (A4B): a mixture-of-experts model (~4B active per token) for on-premises servers and private cloud. Text and image input. Both sizes are validated at 128K tokens of context (the 26B’s architecture supports up to 256K). Get started ollama run medgemma2 Tool calling and clinical reasoning: structured HL7 FHIR queries, SQL, Python for clinical calculations, literature search and MCP. Grounded answers: cites the context you supply, such as clinical guidelines and biomedical literature. Long-context records: 128K-token longitudinal EHR understanding, PDF to FHIR/JSON extraction and clinical coding (LOINC). Medical audio (4B): understanding and dictation transcription from supplied audio. Medical imaging: new support for ECG, mammography and ultrasound, alongside chest X-ray, histopathology, dermatology and fundus images. Benchmarks Agentic tool use, from Google’s model card: Benchmark Metric MedGemma 2 4B Gemma 4 E4B MedGemma 2 26B Gemma 4 26B MedAgentBench Success rate 53.3 48.7 83.7 81.3 AgentEHR (common) F1 27.7 10.2 30.2 23.5 AgentEHR (rare) F1 23.3 7.1 26.5 22.5 ClinSeek-Bench F1 44.0 33.5 50.1 47.2 MedCalc-Bench Verified Accuracy 59.1 37.9 72.8 66.2 Full results for imaging, text, grounding, documents and audio are in Google’s model card . Intended use MedGemma is a starting point for developers, not a clinical tool. Its outputs are not intended to directly inform clinical diagnosis, patient management decisions or treatment recommendations, and must be independently verified. Developers are responsible for validating and adapting the model for their use case. Reference Hugging Face: MedGemma 2 4B · MedGemma 2 26B License:",
       "variants": [
@@ -1096,8 +1096,8 @@
         "tools",
         "vision"
       ],
-      "pulls": 17300,
-      "pulls_text": "17.3K \n  Downloads",
+      "pulls": 17800,
+      "pulls_text": "17.8K \n  Downloads",
       "blurb": "inkling-2-small 3w cloud 594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work. 1M $ $ $ $",
       "name": "594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.",
       "description": "Readme Inkling 2 Small is a Mixture-of-Experts model from Thinking Machines Lab, with 594B total and 17B active parameters. It reads text and images, supports variable reasoning effort, and is built for agentic coding, research and knowledge work. Get started ollama run inkling-2-small:cloud Key Features Efficient Mixture-of-Experts : 594B parameters, with each token routed to 8 of 384 experts (17B active). Agentic coding and research : built for long-horizon coding and autoresearch tasks. Vision : reads documents, charts, screenshots and images, including OCR and visual reasoning. Knowledge work : looks up information, calls tools over MCP and produces finished deliverables. Long context : up to 1M tokens. Benchmarks Thinking Machines reports 86.3% on SWE-bench Pro v2 (Hard), 72.1% on DeepSWE, 85.4 on MCP Atlas and 81.6% on MMMU Pro. See the model card for details. Reference Thinking Machines launch post · Model card · Hugging Face card Write Preview <img src=\"/assets/library/inkling-2-small/20b1694c-999c-4a4d-9959-7e31a2768cb8\" width=\"260\" /> Inkling 2 Small is a Mixture-of-Experts model from Thinking Machines Lab, with 594B total and 17B active parameters. It reads text and images, supports variable reasoning effort, and is built for agentic coding, research and knowledge work. ### Get started ```shell ollama run inkling-2-small:cloud ``` ### Key Features - **Efficient Mixture-of-Experts**: 594B parameters, with each token routed to 8 of 384 experts (17B active). - **Agentic coding and research**: built for long-horizon coding and autoresearch tasks. - **Vision**: reads documents, charts, screenshots and images, including OCR and visual reasoning. - **Knowledge work**: looks up information, calls tools over MCP and produces finished deliverables. - **Long context**: up to 1M tokens. ### Benchmarks Thinking Machines reports 86.3% on SWE-bench Pro v2 (Hard), 72.1% on DeepSWE, 85.4 on MCP Atlas and 81.6% on MMMU Pro. See the [model card](https://thinkingmachines.ai/",
@@ -1119,9 +1119,9 @@
         "thinking",
         "tools"
       ],
-      "pulls": 14200,
-      "pulls_text": "14.2K \n  Downloads",
-      "blurb": "flint-1.1 5d Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window. 14.2K 7 tags",
+      "pulls": 16100,
+      "pulls_text": "16.1K \n  Downloads",
+      "blurb": "flint-1.1 6d Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window. 16.1K 7 tags",
       "name": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
       "description": "Readme Flint 1.1 is Recursive’s open model for local coding agents. It works through repository tasks such as investigating bugs, implementing features and writing tests, reasoning through the work and using tools over multiple turns. It’s a mixture-of-experts model with 39.8B total parameters and about 2.5B active per token, so it runs efficiently on local hardware. Get started ollama run flint-1.1 What’s new since Flint 1.0 Flint 1.1 uses the same base model as Flint 1.0, with new post-training for coding, tool use and agentic tasks. Works reliably across coding tools: in Recursive’s tests in Claude Code, Codex, Cline and other agent harnesses, almost none of Flint 1.1’s tool calls fail (0.4% or less). In Claude Code, it completes 93.5% of coding tasks, up from 67%. Holds up at 4-bit: the 4-bit version loses only 1.2 points compared with the full model (3.4 points for Flint 1.0). Key features Built for coding agents: reasoning and multi-turn tool use. Efficient: 39.8B total parameters, about 2.5B active per token (256 experts, 6 selected per token plus a shared expert). Long context: 262,144 tokens, including prompt and output, enough for large codebases and long agent sessions. Benchmarks Benchmark Flint 1.0 Flint 1.1 Terminal-Bench 2.1 54.9 64.5 SWE-bench Pro v2 89.7 91.5 SWE-bench Verified 74.2 76.6 MCP-Atlas (filtered) 44.2 66.8 WideSearch 58.0 66.6 IFEval 95.1 96.2 Across coding tools Results are from Recursive’s evaluations. See the Hugging Face model card for methodology. Reference Flint 1.1 on Hugging Face License: Apache 2.0 Write Preview <img src=\"/assets/library/flint/dfd80fbb-5886-4bed-ad28-49350a681080\" alt=\"Flint logo\" width=\"160\" /> Flint 1.1 is Recursive's open model for local coding agents. It works through repository tasks such as investigating bugs, implementing features and writing tests, reasoning through the work and using tools over multiple turns. It's a mixture-of-experts model with 39.8B total parameters and about 2.5B active per token, s",
       "variants": [
@@ -1178,82 +1178,14 @@
       "tags_count": 7
     },
     {
-      "slug": "hy4",
-      "capabilities": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "pulls": 10800,
-      "pulls_text": "10.8K \n  Downloads",
-      "blurb": "hy4 2w cloud Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding. 1M $ $ $ $",
-      "name": "Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
-      "description": "Readme Hy4 is Tencent Hy’s flagship open-weight model: a 770B-parameter mixture-of-experts with 49B active per token and a 1M-token context. It understands text and images, and is built for real-world work: coding, office tasks and scientific research. Compared with the preview, Tencent scaled up pre-training and post-training and added vision. Released under the Tencent Hy License. Get started ollama run hy4:cloud Key features Large and efficient: 770B parameters with 49B active per token, plus a built-in draft model for faster decoding. Long context: up to 1M tokens. Vision: understands images, including screenshots and charts. Better than the preview: in Tencent’s internal evaluations, gains on game development and finance tasks, and a lower hallucination rate (5.5% vs 15.8%). Open weights: Tencent Hy License. Reference Tencent research page · Hugging Face · System card Write Preview <img src=\"/assets/library/hy4-flash/c7c94fe0-a70e-40b9-8117-a00a91c25429\" width=\"400\" alt=\"Tencent Hy\" /> Hy4 is Tencent Hy's flagship open-weight model: a 770B-parameter mixture-of-experts with 49B active per token and a 1M-token context. It understands text and images, and is built for real-world work: coding, office tasks and scientific research. Compared with the preview, Tencent scaled up pre-training and post-training and added vision. Released under the Tencent Hy License. ## Get started ``` ollama run hy4:cloud ``` ## Key features - **Large and efficient:** 770B parameters with 49B active per token, plus a built-in draft model for faster decoding. - **Long context:** up to 1M tokens. - **Vision:** understands images, including screenshots and charts. - **Better than the preview:** in Tencent's internal evaluations, gains on game development and finance tasks, and a lower hallucination rate (5.5% vs 15.8%). - **Open weights:** Tencent Hy License. ## Reference [Tencent research page](https://hy.tencent.ai/research/hy4) · [Hugging Face](https://huggingface.co/tencent/Hy4) · [Sys",
-      "variants": [
-        {
-          "tag": "hy4:cloud",
-          "size_text": null,
-          "size_bytes": null,
-          "context": null,
-          "input": "Text"
-        }
-      ],
-      "tags_count": 1
-    },
-    {
-      "slug": "ergo",
-      "capabilities": [
-        "thinking",
-        "tools"
-      ],
-      "pulls": 940,
-      "pulls_text": "940 \n  Downloads",
-      "blurb": "ergo 6d cloud Amazon's frontier open-weights model for software engineering and agentic workflows. 1M $ $ $ $",
-      "name": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
-      "description": "Readme Amazon Ergo is Amazon’s first open-weights model, built for software engineering and agentic work: it plans, calls tools and checks its own results. Highlights Mixture of experts: 1.1T total parameters, 55B active per token. Long context: 1M-token context window, up to 128K output tokens. Built for coding agents: designed for complex, long-running tasks. Zero data retention: prompts and outputs aren’t stored. Benchmarks Ergo ranks #2 on DeepSWE and AutomationBench-AA among the open and closed models Amazon compared. † marks results from independent public leaderboards; the rest are Amazon’s runs. Full results and methodology: Amazon’s announcement . Reference Hugging Face: Amazon-FMR/Ergo Announcement: Amazon Ergo Bedrock model card: Amazon Ergo 1.0 License: Amazon Ergo Open-Weights License Write Preview <img src=\"/assets/library/ergo/e2c5bff6-b04e-4951-805e-cbdf16338866\" alt=\"Ergo\" width=\"300\" /> Amazon Ergo is Amazon's first open-weights model, built for software engineering and agentic work: it plans, calls tools and checks its own results. ## Highlights - **Mixture of experts:** 1.1T total parameters, 55B active per token. - **Long context:** 1M-token context window, up to 128K output tokens. - **Built for coding agents:** designed for complex, long-running tasks. - **Zero data retention:** prompts and outputs aren't stored. ## Benchmarks Ergo ranks #2 on DeepSWE and AutomationBench-AA among the open and closed models Amazon compared. ![Amazon Ergo benchmarks](/assets/library/ergo/4bf1d41e-b9ee-4c68-931c-3f7c2da28c4c) † marks results from independent public leaderboards; the rest are Amazon's runs. Full results and methodology: [Amazon's announcement](https://www.aboutamazon.com/amazon-ergo). ## Reference - **Hugging Face:** [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) - **Announcement:** [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) - **Bedrock model card:** [Amazon Ergo 1.0](https://docs.aws.amazon.com/bedrock/latest/userguide/mode",
-      "variants": [
-        {
-          "tag": "ergo:cloud",
-          "size_text": null,
-          "size_bytes": null,
-          "context": null,
-          "input": "Text"
-        }
-      ],
-      "tags_count": 1
-    },
-    {
-      "slug": "glm-5.4",
-      "capabilities": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "pulls": 516,
-      "pulls_text": "516 \n  Downloads",
-      "blurb": "glm-5.4 6d cloud GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture. 1M $ $ $ $",
-      "name": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
-      "description": "Readme GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture so the model gets more compute per token with the same number of parameters to be more efficient when compared to larger models. Highlights 1M token context window and up to 128K output tokens Uses 10 to 14% fewer output tokens than a non-looped model of the same size in Z.ai’s tests, mostly from shorter thinking Largest gains in math, science, and long-context tasks Supports tool calling and structured output Z.ai has been training GLM-5.4 to use code for work outside regular software development. It can write code to edit a music video, design a robotic arm in FreeCAD, build a full game with physics and combat, and render a 3D scene with custom GLSL shaders. Known limitations On hard problems GLM-5.4 can think for a very long time before answering. Z.ai says the extra thinking usually improves accuracy, but expect slower responses. References Z.ai blog post Z.ai documentation Write Preview <img src=\"/assets/library/glm-4.7-flash/8e1f3c2e-cfb1-4516-a57c-312b7daac14a\" width=\"128\" /> GLM-5.4 is Z.ai's new flagship model built on a Loop Transformer architecture so the model gets more compute per token with the same number of parameters to be more efficient when compared to larger models. ### Highlights - 1M token context window and up to 128K output tokens - Uses 10 to 14% fewer output tokens than a non-looped model of the same size in Z.ai's tests, mostly from shorter thinking - Largest gains in math, science, and long-context tasks - Supports tool calling and structured output Z.ai has been training GLM-5.4 to use code for work outside regular software development. It can write code to edit a music video, design a robotic arm in FreeCAD, build a full game with physics and combat, and render a 3D scene with custom GLSL shaders. ### Known limitations On hard problems GLM-5.4 can think for a very long time before answering. Z.ai says the extra thinking usually improves accuracy, but ex",
-      "variants": [
-        {
-          "tag": "glm-5.4:cloud",
-          "size_text": null,
-          "size_bytes": null,
-          "context": null,
-          "input": "Text"
-        }
-      ],
-      "tags_count": 1
-    },
-    {
       "slug": "molmo3",
       "capabilities": [
         "reasoning",
         "vision"
       ],
-      "pulls": 63,
-      "pulls_text": "063 \n  Downloads",
-      "blurb": "molmo3 4d Ai2's fully open -language model, with stronger multi-image, 3D and spatial understanding. 9,054 7 tags 4b 8b",
+      "pulls": 13100,
+      "pulls_text": "13.1K \n  Downloads",
+      "blurb": "molmo3 5d Ai2's fully open -language model, with stronger multi-image, 3D and spatial understanding. 13.1K 7 tags 4b 8b",
       "name": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
       "description": "Readme Molmo 3 is Ai2’s fully open vision-language model: the weights, training data and training code are all released. It builds on Molmo 2, adding 3D and spatial understanding while matching or slightly improving on Molmo 2 for everyday image questions. Note: Molmo 3 runs on Mac only for now. Support for other platforms is coming. Molmo 3 4B: built on Qwen3-4B-Instruct-2507 with the SigLIP 2 vision encoder Molmo 3 8B: built on Qwen3-8B with the SigLIP 2 vision encoder What’s new since Molmo 2 Better across multiple images: large gains when comparing images, especially on relative depth and matching points between views. 3D and spatial understanding: depth, surface orientation, camera angles and distances. Leads open-weight models on spatial reasoning: even the 4B averages 64.5 across seven spatial benchmarks, vs 55.1 for Qwen3.8-27B. Pointing and segmentation: best among open models on Ai2’s pointing and segmentation benchmarks. Benchmarks Benchmark (average) Molmo 3 4B Molmo 2 4B Molmo 3 8B Molmo 2 8B Single-image QA 81.8 80.4 82.8 81.7 Multi-image QA 62.6 57.8 63.6 56.4 In Ollama Image understanding: describe, analyze and answer questions about images. Runs on Mac only for now. Support for other platforms is coming. Reference Hugging Face: Molmo 3 4B · Molmo 3 8B Blog: Molmo 3 Tech report: Molmo 3 tech report License: Apache 2.0 Write Preview <img src=\"/assets/library/molmo3/fafafb45-e7a0-4b4d-bb6d-a0c4f9425d0a\" alt=\"Ai2\" width=\"400\" /> Molmo 3 is Ai2's fully open vision-language model: the weights, training data and training code are all released. It builds on Molmo 2, adding 3D and spatial understanding while matching or slightly improving on Molmo 2 for everyday image questions. **Note:** Molmo 3 runs on Mac only for now. Support for other platforms is coming. - **Molmo 3 4B:** built on Qwen3-4B-Instruct-2507 with the SigLIP 2 vision encoder - **Molmo 3 8B:** built on Qwen3-8B with the SigLIP 2 vision encoder ## What's new since Molmo 2 - **Better across mul",
       "variants": [
@@ -1308,6 +1240,74 @@
         }
       ],
       "tags_count": 7
+    },
+    {
+      "slug": "hy4",
+      "capabilities": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "pulls": 11400,
+      "pulls_text": "11.4K \n  Downloads",
+      "blurb": "hy4 2w cloud Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding. 1M $ $ $ $",
+      "name": "Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
+      "description": "Readme Hy4 is Tencent Hy’s flagship open-weight model: a 770B-parameter mixture-of-experts with 49B active per token and a 1M-token context. It understands text and images, and is built for real-world work: coding, office tasks and scientific research. Compared with the preview, Tencent scaled up pre-training and post-training and added vision. Released under the Tencent Hy License. Get started ollama run hy4:cloud Key features Large and efficient: 770B parameters with 49B active per token, plus a built-in draft model for faster decoding. Long context: up to 1M tokens. Vision: understands images, including screenshots and charts. Better than the preview: in Tencent’s internal evaluations, gains on game development and finance tasks, and a lower hallucination rate (5.5% vs 15.8%). Open weights: Tencent Hy License. Reference Tencent research page · Hugging Face · System card Write Preview <img src=\"/assets/library/hy4-flash/c7c94fe0-a70e-40b9-8117-a00a91c25429\" width=\"400\" alt=\"Tencent Hy\" /> Hy4 is Tencent Hy's flagship open-weight model: a 770B-parameter mixture-of-experts with 49B active per token and a 1M-token context. It understands text and images, and is built for real-world work: coding, office tasks and scientific research. Compared with the preview, Tencent scaled up pre-training and post-training and added vision. Released under the Tencent Hy License. ## Get started ``` ollama run hy4:cloud ``` ## Key features - **Large and efficient:** 770B parameters with 49B active per token, plus a built-in draft model for faster decoding. - **Long context:** up to 1M tokens. - **Vision:** understands images, including screenshots and charts. - **Better than the preview:** in Tencent's internal evaluations, gains on game development and finance tasks, and a lower hallucination rate (5.5% vs 15.8%). - **Open weights:** Tencent Hy License. ## Reference [Tencent research page](https://hy.tencent.ai/research/hy4) · [Hugging Face](https://huggingface.co/tencent/Hy4) · [Sys",
+      "variants": [
+        {
+          "tag": "hy4:cloud",
+          "size_text": null,
+          "size_bytes": null,
+          "context": null,
+          "input": "Text"
+        }
+      ],
+      "tags_count": 1
+    },
+    {
+      "slug": "glm-5.4",
+      "capabilities": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "pulls": 10700,
+      "pulls_text": "10.7K \n  Downloads",
+      "blurb": "glm-5.4 1w cloud GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture. 1M $ $ $ $",
+      "name": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
+      "description": "Readme GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture so the model gets more compute per token with the same number of parameters to be more efficient when compared to larger models. Highlights 1M token context window and up to 128K output tokens Uses 10 to 14% fewer output tokens than a non-looped model of the same size in Z.ai’s tests, mostly from shorter thinking Largest gains in math, science, and long-context tasks Supports tool calling and structured output Z.ai has been training GLM-5.4 to use code for work outside regular software development. It can write code to edit a music video, design a robotic arm in FreeCAD, build a full game with physics and combat, and render a 3D scene with custom GLSL shaders. Known limitations On hard problems GLM-5.4 can think for a very long time before answering. Z.ai says the extra thinking usually improves accuracy, but expect slower responses. References Z.ai blog post Z.ai documentation Write Preview <img src=\"/assets/library/glm-4.7-flash/8e1f3c2e-cfb1-4516-a57c-312b7daac14a\" width=\"128\" /> GLM-5.4 is Z.ai's new flagship model built on a Loop Transformer architecture so the model gets more compute per token with the same number of parameters to be more efficient when compared to larger models. ### Highlights - 1M token context window and up to 128K output tokens - Uses 10 to 14% fewer output tokens than a non-looped model of the same size in Z.ai's tests, mostly from shorter thinking - Largest gains in math, science, and long-context tasks - Supports tool calling and structured output Z.ai has been training GLM-5.4 to use code for work outside regular software development. It can write code to edit a music video, design a robotic arm in FreeCAD, build a full game with physics and combat, and render a 3D scene with custom GLSL shaders. ### Known limitations On hard problems GLM-5.4 can think for a very long time before answering. Z.ai says the extra thinking usually improves accuracy, but ex",
+      "variants": [
+        {
+          "tag": "glm-5.4:cloud",
+          "size_text": null,
+          "size_bytes": null,
+          "context": null,
+          "input": "Text"
+        }
+      ],
+      "tags_count": 1
+    },
+    {
+      "slug": "ergo",
+      "capabilities": [
+        "thinking",
+        "tools"
+      ],
+      "pulls": 688,
+      "pulls_text": "688 \n  Downloads",
+      "blurb": "ergo 1w cloud Amazon's frontier open-weights model for software engineering and agentic workflows. 1M $ $ $ $",
+      "name": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+      "description": "Readme Amazon Ergo is Amazon’s first open-weights model, built for software engineering and agentic work: it plans, calls tools and checks its own results. Highlights Mixture of experts: 1.1T total parameters, 55B active per token. Long context: 1M-token context window, up to 128K output tokens. Built for coding agents: designed for complex, long-running tasks. Zero data retention: prompts and outputs aren’t stored. Benchmarks Ergo ranks #2 on DeepSWE and AutomationBench-AA among the open and closed models Amazon compared. † marks results from independent public leaderboards; the rest are Amazon’s runs. Full results and methodology: Amazon’s announcement . Reference Hugging Face: Amazon-FMR/Ergo Announcement: Amazon Ergo Bedrock model card: Amazon Ergo 1.0 License: Amazon Ergo Open-Weights License Write Preview <img src=\"/assets/library/ergo/e2c5bff6-b04e-4951-805e-cbdf16338866\" alt=\"Ergo\" width=\"300\" /> Amazon Ergo is Amazon's first open-weights model, built for software engineering and agentic work: it plans, calls tools and checks its own results. ## Highlights - **Mixture of experts:** 1.1T total parameters, 55B active per token. - **Long context:** 1M-token context window, up to 128K output tokens. - **Built for coding agents:** designed for complex, long-running tasks. - **Zero data retention:** prompts and outputs aren't stored. ## Benchmarks Ergo ranks #2 on DeepSWE and AutomationBench-AA among the open and closed models Amazon compared. ![Amazon Ergo benchmarks](/assets/library/ergo/4bf1d41e-b9ee-4c68-931c-3f7c2da28c4c) † marks results from independent public leaderboards; the rest are Amazon's runs. Full results and methodology: [Amazon's announcement](https://www.aboutamazon.com/amazon-ergo). ## Reference - **Hugging Face:** [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) - **Announcement:** [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) - **Bedrock model card:** [Amazon Ergo 1.0](https://docs.aws.amazon.com/bedrock/latest/userguide/mode",
+      "variants": [
+        {
+          "tag": "ergo:cloud",
+          "size_text": null,
+          "size_bytes": null,
+          "context": null,
+          "input": "Text"
+        }
+      ],
+      "tags_count": 1
     }
   ]
 }
